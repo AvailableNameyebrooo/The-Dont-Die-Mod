@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "dontdie",
+  "version": "1.0.0",
+  "name": "DONT DIE",
+  "description": "Warns you when you are at 4 hearts or less.",
+  "icon": "assets/dontdie/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dontdie.DontDie"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
